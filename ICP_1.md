@@ -1,5 +1,5 @@
 
-#Task Description
+# Task Description
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/task.PNG)
 
 # Screenshot of the GitHub repository 
