@@ -3,13 +3,13 @@
 
 
 # Screenshots of code and Data analysis tasks 
-##1.Remove Stopword
+## 1.Remove Stopword
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/remove%20stopword.PNG)
-##2.Stemming
+## 2.Stemming
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/stemming.PNG)
-##3.Postag
+## 3.Postag
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/postag.PNG)
-##4.Wordcloud
+## 4.Wordcloud
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/wordcloud.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/wordcloud2.PNG)
 
