@@ -1,15 +1,19 @@
-## Screenshot of the GitHub repository 
+# Screenshot of the GitHub repository 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/create_rep.PNG)
 
 
-## Screenshots of code and Data analysis tasks 
+# Screenshots of code and Data analysis tasks 
+##1.Remove Stopword
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/remove%20stopword.PNG)
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/postag.PNG)
+##2.Stemming
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/stemming.PNG)
+##3.Postag
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/postag.PNG)
+##4.Wordcloud
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/wordcloud.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/wordcloud2.PNG)
 
-##  video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
+#  video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
 
 ### Video URL: [Youtube_Video](https://youtu.be/QyDDdfbX20w)
 
