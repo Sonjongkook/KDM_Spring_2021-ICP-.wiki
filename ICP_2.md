@@ -19,7 +19,9 @@
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/5.PNG)
 
 # What I learned in the ICP
-I learned the Basic step of text data analysis and how to use nltk modules
+I learned how to fulfill some NLP tasks like Part-of-speech tagger, Named entity recognizer, Co-reference resolution, Lemmatizatione, Parsing.
+Insetead of  CoreNLP API, I used soem python libraries like spacy, nltk, textblob. Thanks to that, I could have learned how to utilize each module when
+it comes to the NLP. 
 
 #  video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
 
