@@ -6,15 +6,16 @@
 
 
 # Screenshots of code and Data analysis tasks 
-## 1.Remove Stopword
+## 1.Part-of-speech (POS) tagger
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/remove%20stopword.PNG)
-## 2.Stemming
+## 2.Named entity recognizer (NER)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/stemming.PNG)
-## 3.Postag
+## 3.Co-reference resolution
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/postag.PNG)
-## 4.Wordcloud
+## 4.Lemmatization
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/wordcloud.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/wordcloud2.PNG)
+## 5.Parsing
 
 # What I learned in the ICP
 I learned the Basic step of text data analysis and how to use nltk modules
