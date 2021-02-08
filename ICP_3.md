@@ -6,21 +6,16 @@
 
 
 # Design/ implementation (include screenshots with explanations)
-## 1.Part-of-speech (POS) tagger
+## 1. Triplet Extraction
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/1.PNG)
-## 2.Named entity recognizer (NER)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2.PNG)
-## 3.Co-reference resolution
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/4.PNG)
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/result1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/result2.PNG)
 
-
-## 4.Lemmatization
+## 2. WordNet Task: (use the nltk wordnet library provided in the source code) 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2-1.PNG)
-
-## 5.Parsing
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2-3.PNG)
 
