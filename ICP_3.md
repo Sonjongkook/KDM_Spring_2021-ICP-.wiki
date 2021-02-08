@@ -5,7 +5,7 @@
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/create_rep.PNG)
 
 
-# Screenshots of code and Data analysis tasks 
+# Design/ implementation (include screenshots with explanations)
 ## 1.Part-of-speech (POS) tagger
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/1.PNG)
 ## 2.Named entity recognizer (NER)
@@ -29,6 +29,8 @@
 I learned how to fulfill some NLP tasks like Part-of-speech tagger, Named entity recognizer, Co-reference resolution, Lemmatizatione, Parsing.
 Insetead of  CoreNLP API, I used soem python libraries like spacy, nltk, textblob. Thanks to that, I could have learned how to utilize each module when
 it comes to the NLP. 
+
+# What the challenge you have faced
 
 #  video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
 
