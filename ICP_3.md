@@ -1,5 +1,5 @@
 # Task Description
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/task.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/Task.PNG)
 
 # Screenshot of the GitHub repository 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP1/Documentation/create_rep.PNG)
@@ -7,16 +7,23 @@
 
 # Screenshots of code and Data analysis tasks 
 ## 1.Part-of-speech (POS) tagger
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/1.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/1.PNG)
 ## 2.Named entity recognizer (NER)
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/2.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2.PNG)
 ## 3.Co-reference resolution
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/3.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/4.PNG)
+
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/result1.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/result2.PNG)
+
+
 ## 4.Lemmatization
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/4.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2-1.PNG)
 
 ## 5.Parsing
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP2/Documentation/5.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2-2.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP3/Documentation/2-3.PNG)
+
 
 # What I learned in the ICP
 I learned how to fulfill some NLP tasks like Part-of-speech tagger, Named entity recognizer, Co-reference resolution, Lemmatizatione, Parsing.
