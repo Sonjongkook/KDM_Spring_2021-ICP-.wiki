@@ -9,8 +9,9 @@
 ## Creating Textfiles
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/1.Open%20textfile.PNG)
-Created 5 textfiles and opened in the code Using sklearn library which has an inbuilt Tfidf vectorizer class that can generate tfidf for a given corpus.
-Modify added row named total in order to filter the top ten tfidf words.
+
+**Created 5 textfiles and opened in the code Using sklearn library which has an inbuilt Tfidf vectorizer class that can generate tfidf for a given corpus.**
+**Modify added row named total in order to filter the top ten tfidf words.**
 
 ## Task1-a: Find out the top 10  TF-IDF words for the above input 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/2.Task1(a)(modi).PNG)
