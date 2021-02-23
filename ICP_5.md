@@ -6,31 +6,31 @@
 
 
 # Design/ implementation (include screenshots with explanations)
-## 1. Pyspark setup and import dataset
+
+## Creating Textfiles
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/1.Open%20textfile.PNG)
 
-## 2. Transformation Tasks
-### a. Group by contraction
+## Task1-a: Find out the top 10  TF-IDF words for the above input 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/2.Task1(a).PNG)
-### b. Filter by tenure
+
+## Task1-b: Find out the top 10  TF-IDF words for the lemmatized input 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/3.Task1(b-1).PNG)
-### c. Sort by gender
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/4.Task1(b-2).PNG)
 
-## 3. Actions Tasks
-### a. Print summary
+## Task1-c: Find out the top 10 TF-IDF words for the n-gram based input.
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/5.Task1(c-1).PNG)
-### b. Take 7 number of elements
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/6.Task1(c-2).PNG)
-### c. Take first element
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/7.Task2(a-1).PNG)
 
+## Task2-a: Try without NLP
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/7.Task2(a-1).PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/8.Task2(a-2).PNG)
 
+## Task2-b: Try with Lemmatization
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/9.Task2(b-1).PNG)
-
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/10.Task2(b-2).PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/11.Task2(b-3).PNG)
+
+## Task2-c: Try with NGrams
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/12.Task2(c-1).PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP5/Documentation/13.Task2(c-2).PNG)
 
