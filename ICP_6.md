@@ -76,3 +76,16 @@ The alpha model can be set to symmetric where the symmetric score is calculated 
 
 From my trial I could have concluded that the best 3 hyperparapeter value is number_topic 6 num_passes 15 alpha 0.1 because I could get 
 best coherent score
+
+
+# What I learned in the ICP
+I could have learned the LDA model more deeply. I could understand the hyperparameters of the model and How change them to tune the model. I tried several times with changing parameter And could have insight what is the optimal value for the coherence score. coherence is a set of statements or facts that is said to be coherent, if they support each other. Thus, a coherent fact set can be interpreted in a context that covers all or most of the facts.
+
+# What the challenge you have faced
+Everything was good for me
+
+#  video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
+
+### Video URL: [Youtube_Video](https://www.youtube.com/watch?v=xlQk0p_trgg)
+
+##  Complete the Feedback form
