@@ -52,3 +52,7 @@
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-3.PNG)
+
+
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/Table.PNG)
+
