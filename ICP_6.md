@@ -1,11 +1,11 @@
 I picked 3 hyperparameter num_topics passes alpha
 
-run 1: source code hypeparameter num_topics = 7 passes= 15 alpha = auto
+# run 1: source code hypeparameter num_topics = 7 passes= 15 alpha = auto
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-3.PNG)
 
-run 2: hypeparameter num_topics =3 passes= 10 alpha = 0.1
+# run 2: hypeparameter num_topics =3 passes= 10 alpha = 0.1
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/2-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/2-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/2-3.PNG)
