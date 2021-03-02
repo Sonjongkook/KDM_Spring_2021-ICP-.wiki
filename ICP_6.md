@@ -60,14 +60,19 @@
 
 # 4.Justify your selection of 3 hyperparameters and their respective values in each of these runs
 
-# 5.In your opinion, for each of these 3 hyperparameters what is the best value and why ?  
 1) Number of Topics
 : number of topics are directly related with coherence score. The coherence score seems to increase with the number of topic but
 Not equally just a trend. I used range of 2 to 8 of topics. after many trial I could figure out that the best number of topic in this
 Icp is 5 or 6. 
 
 2) Number of passes 
-: the number of passes control how often the model is trained on the entire corpus Each time the pass occurs we repeat a particular loop over each document. The optimal number of passes in our ICP I can assume 20~25
+: the number of passes control how often the model is trained on the entire corpus Each time the pass occurs we repeat a particular loop over each document. The optimal number of passes in our ICP I can assume 15~20. I tried a number of passes at a very high number but it could not give any increase of coherence score after some degree.
 
 3)Alpha
-The alpha model can be set to symmetric where the symmetric score is calculated in genism by dividing 1.0/number of topics. Alpha can be set to 'symmetric’, ‘asymmetric’, or ‘auto’. For ‘auto’, the model automatically learns the best values for the hyperparameters as it is trained on more and more data. The trade-off is that ‘auto’ takes longer to compute than ‘symmetric’ or ‘asymmetric’.
+The alpha model can be set to symmetric where the symmetric score is calculated in genism by dividing 1.0/number of topics. Alpha can be set to 'symmetric’, ‘asymmetric’, or ‘auto’. For ‘auto’, the model automatically learns the best values for the hyperparameters as it is trained on more and more data. The trade-off is that ‘auto’ takes longer to compute. In our ICP I varied the alpha value from 0.1 symmetric, auto. High coherence score came out when alpha was auto or 0.1
+
+
+# 5.In your opinion, for each of these 3 hyperparameters what is the best value and why ?  
+
+From my trial I could have concluded that the best 3 hyperparapeter value is number_topic 6 num_passes 15 alpha 0.1 because I could get 
+best coherent score
