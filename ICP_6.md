@@ -1,4 +1,7 @@
-I picked 3 hyperparameter num_topics passes alpha
+# 1. Downloadthe data and source cod
+
+# 2. Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). Note once you picked the 3 hyperparameters you need to use them for all the other
+## I picked 3 hyperparameter num_topics passes alpha
 
 # run 1: source code hypeparameter num_topics = 7 passes= 15 alpha = auto
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-1.PNG)
