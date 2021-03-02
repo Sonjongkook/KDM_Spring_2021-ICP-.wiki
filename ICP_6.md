@@ -54,5 +54,20 @@
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-3.PNG)
 
 
+# 3. Write down thecoherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
+
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/Table.PNG)
 
+# 4.Justify your selection of 3 hyperparameters and their respective values in each of these runs
+
+# 5.In your opinion, for each of these 3 hyperparameters what is the best value and why ?  
+1) Number of Topics
+: number of topics are directly related with coherence score. The coherence score seems to increase with the number of topic but
+Not equally just a trend. I used range of 2 to 8 of topics. after many trial I could figure out that the best number of topic in this
+Icp is 5 or 6. 
+
+2) Number of passes 
+: the number of passes control how often the model is trained on the entire corpus Each time the pass occurs we repeat a particular loop over each document. The optimal number of passes in our ICP I can assume 20~25
+
+3)Alpha
+The alpha model can be set to symmetric where the symmetric score is calculated in genism by dividing 1.0/number of topics. Alpha can be set to 'symmetric’, ‘asymmetric’, or ‘auto’. For ‘auto’, the model automatically learns the best values for the hyperparameters as it is trained on more and more data. The trade-off is that ‘auto’ takes longer to compute than ‘symmetric’ or ‘asymmetric’.
