@@ -3,52 +3,65 @@
 # 2. Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). Note once you picked the 3 hyperparameters you need to use them for all the other
 ## I picked 3 hyperparameter num_topics passes alpha
 
-# run 1: source code hypeparameter num_topics = 7 passes= 15 alpha = auto
+# Run 1: source code hypeparameter num_topics = 7 passes= 15 alpha = auto
+## This is given hyperparameter in the source code
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/1-3.PNG)
 
-# run 2: hypeparameter num_topics =3 passes= 10 alpha = 0.1
+
+# Run 2: hypeparameter num_topics =3 passes= 10 alpha = 0.1
+## I tried to lower each hyperparameter but the result is not good. below the given coherence score
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/2-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/2-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/2-3.PNG)
 
-# run 3: hypeparameter num_topics =2 passes= 8 alpha = auto
+
+# Run 3: hypeparameter num_topics =2 passes= 8 alpha = auto
+## To make sure, I set even lower number of topics and passes and the coherence score is low so we can conclude 
+## to get higher coherence score we need to increase num_topics and passes
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/3-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/3-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/3-3.PNG)
 
-# run 4: hypeparameter num_topics =8 passes= 18 alpha = symmetric
+# Run 4: hypeparameter num_topics =8 passes= 18 alpha = symmetric
+## By increase both topics and passes one can find out that the coherent score increase
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/4-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/4-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/4-3.PNG)
 
-# run 5: hypeparameter num_topics =7 passes= 20 alpha = auto
+# Run 5: hypeparameter num_topics =7 passes= 20 alpha = auto
+## To tune more deeply, Setting num_topic 7 and num_passes 20 we could get better coherent score
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/5-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/5-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/5-3.PNG)
 
-# run 6: hypeparameter num_topics =6 passes=25 alpha = auto
+# Run 6: hypeparameter num_topics =6 passes=25 alpha = auto
+## Change the num topic and passes and not much change in this case
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/6-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/6-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/6-3.PNG)
 
-# run 7: hypeparameter num_topics =5 passes= 23 alpha = symmetric
+# Run 7: hypeparameter num_topics =5 passes= 23 alpha = symmetric
+## Change the num topic to 5 and passes to 23 and alpha for symmetric but not much change in this case
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/7-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/7-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/7-3.PNG)
 
-# run 8: hypeparameter num_topics =6 passes= 15 alpha = 0.1
+# Run 8: hypeparameter num_topics =6 passes= 15 alpha = 0.1
+## Change the num topic 6 and passes 15 and alpha 0.1 and we could get the highest score
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/8-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/8-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/8-3.PNG)
 
-# run 9: hypeparameter num_topics =6 passes= 20 alpha = 0.1
+# Run 9: hypeparameter num_topics =6 passes= 20 alpha = 0.1
+## Change the num topic to 6 and passes to 20 and alpha for symmetric and lower than the given one not that good change
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/9-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/9-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/9-3.PNG)
 
-# run 10: hypeparameter num_topics =5 passes= 20 alpha = auto
+# Run 10: hypeparameter num_topics =5 passes= 20 alpha = auto
+## Change the num topic to 5 and passes to 20 and alpha for auto higher than before
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-1.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-2.PNG)
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP6/Documentation/10-3.PNG)
