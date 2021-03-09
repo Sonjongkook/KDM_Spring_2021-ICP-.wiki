@@ -10,6 +10,8 @@
 * Offspring
 * Parent
 * Son
+* Friends
+* Coworkers
 
 ## Report the Predicates
 * hasChild
@@ -21,8 +23,8 @@
 ## Report the Triplets
 * (Mary, hasGender, Female)
 * (Mary, fullName, "Mary Jost")
-* (Dalton, hasGender, Male)
-* (Dalton, fullName, "Dalton Gilmore")
+* (JK, hasGender, Male)
+* (JK, fullName, "Jongkook Son")
 
 
 
