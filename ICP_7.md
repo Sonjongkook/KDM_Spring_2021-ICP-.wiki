@@ -26,6 +26,7 @@
 * (JK, hasGender, Male)
 * (JK, fullName, "Jongkook Son")
 
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/0.PNG)
 
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/1.PNG)
