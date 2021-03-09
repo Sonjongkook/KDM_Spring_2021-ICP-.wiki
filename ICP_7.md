@@ -66,3 +66,16 @@
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/visualization.PNG)
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/visualiz2.PNG)
+
+
+# What I learned in the ICP
+Protégé is a free, open-source platform to construct domain models and knowledge-based applications with ontologiesWebVOWL's utility when it comes to ontologies, and the semantic web. I was able to understand e how can come together when building an ontology and how to create an efficient way of connecting entities and concepts and showing their relationships and properties. Overall, I could have learned how postgre is work and why it is efficient for organizing certain information about entities and their relations and properties, as well as the semantic web. 
+
+# What the challenge you have faced
+Everything was good for me
+
+#  video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
+
+### Video URL: [Youtube_Video](https://www.youtube.com/watch?v=xlQk0p_trgg)
+
+##  Complete the Feedback form
