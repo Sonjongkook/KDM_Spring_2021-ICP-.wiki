@@ -1,4 +1,4 @@
-# 1.Follow the tutorial provided in the presentation. Create your own ontology using Protégé tool andadd all the relations provided in the lab lecture and:
+# 1.Follow the tutorial provided in the presentation. Create your own ontology using Protégé tool andadd all the relations provided in the lab and lecture :
 
 ## Report the Entities
 * Ethnicity
@@ -25,6 +25,8 @@
 * (Mary, fullName, "Mary Jost")
 * (JK, hasGender, Male)
 * (JK, fullName, "Jongkook Son")
+
+# Process of ICP
 
 ### 1.Create classes and subclasses
 
