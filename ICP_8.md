@@ -1,73 +1,42 @@
-# 1.Follow the tutorial provided in the presentation. Create your own ontology using Protégé tool andadd all the relations provided in the lab and lecture :
+# Tasks 
+## 1)Take Three Text Abstract online (news articles, blogs, etc) 
 
-## Report the Entities
-* Ethnicity
-* Gender
-* Person
-* Daughter
-* Father
-* Mother
-* Offspring
-* Parent
-* Son
-* Friends
-* Coworkers
+## 2)Perform triplet extraction on the Abstracts by using python and have Triplets ready for ontology <S,P,O>. (we have performed triplet extraction in ICP3).
 
-## Report the Predicates
-* hasChild
-* hasGender
-* hasParent
-* hasSibling
-* fullName
+## 3)Create the ontologies from the triplet using Protégé tool 
 
-## Report the Triplets
-* (Mary, hasGender, Female)
-* (Mary, fullName, "Mary Jost")
-* (JK, hasGender, Male)
-* (JK, fullName, "Jongkook Son")
+## 4)Display your ontologies using VOWL (http://www.visualdataweb.de/webvowl/)
+
 
 # Process of ICP
 
-### 1.Create classes and subclasses
+### Perform triplet extraction 
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/0.PNG)
-
-### 2.Create Object Properties
-
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/1.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/code1.PNG)
 
 
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/code2.PNG)
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/2.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput1.PNG)
 
-### 3. Create data property "FullName"
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/3.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput2.PNG)
+
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput3.PNG)
 
 
-### 4. Create object property restrictions by setting the cardinality of hasGender to 1 Gender for every Person
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/4.PNG)
 
-### 5. Make family ontology complex by making classes Gender, Ethnicity, and Person disjoint from one another
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/5.PNG)
+### 3. Create data entity
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/entity.PNG)
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/6.PNG)
+### 4. Create object properties which are predicates
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/predicates.PNG)
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/7.PNG)
+### 5. Individuals
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/individual.PNG)
 
-### 6. Sparql query
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/8.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/Result1.PNG)
 
-### 7. Create a new individual "Mary" and "JK"
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/9.PNG)
-
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/10.PNG)
-
-# 2.Display your ontology using VOWL
-
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/visualization.PNG)
-
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP7/Documentation/visualiz2.PNG)
 
 
 # What I learned in the ICP
