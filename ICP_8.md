@@ -19,17 +19,19 @@ First, This is a simple task: open the desired file, use spaCy to perform the NL
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/code2.PNG)
 
+These are the extracted triples from the first abstract.
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput1.PNG)
 
+Here are the extracted triples from the second abstract.
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/output2.PNG)
 
+Here are the extracted triples from the third abstract.
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/output3.PNG)
 
-
-
+Now  construct the ontology for these abstracts. I've chosen the `input1.txt', since I think it is the most appropriate for Using Protégé, I will render both the subjects and objects as class objects, while the verbs will function as object and data properties.
 
 ### 3. Create data entity
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/entity.PNG)
@@ -40,8 +42,9 @@ First, This is a simple task: open the desired file, use spaCy to perform the NL
 ### 5. Individuals
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/individual.PNG)
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/Result1.PNG)
 
+### 6. Visualization with Vowl
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/Result1.PNG)
 
 
 # What I learned in the ICP
