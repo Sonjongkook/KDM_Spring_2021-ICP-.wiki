@@ -12,6 +12,8 @@
 
 ### Perform triplet extraction 
 
+First, This is a simple task: open the desired file, use spaCy to perform the NLP extraction, and print the results. The texts I am using are from the news articles, concerning politics and world news
+
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/code1.PNG)
 
 
