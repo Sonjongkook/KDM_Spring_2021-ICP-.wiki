@@ -48,7 +48,7 @@ Now  construct the ontology for these abstracts. I've chosen the `input1.txt', s
 
 
 # What I learned in the ICP
-Protégé is a free, open-source platform to construct domain models and knowledge-based applications with ontologiesWebVOWL's utility when it comes to ontologies and the semantic web. I was able to how protege is useful when building an ontology and how to create an efficient way of connecting entities and concepts and showing their relationships and properties. Overall, I could have learned how postgre is work and why it is efficient for organizing certain information about entities and their relations and properties, as well as the semantic web.
+In this ICP We've learned how to extract triplets by using the spacy module and construct ontology using postgre and finally visualize the results with the webVowlP Overall, It was great opportunity to learn overall ontology construction. I could have learned how postgre is work and why it is efficient for organizing certain information about entities and their relations and properties, as well as the semantic web.
 
 # What the challenge you have faced
 Everything was good for me
