@@ -19,11 +19,14 @@ First, This is a simple task: open the desired file, use spaCy to perform the NL
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/code2.PNG)
 
+
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput1.PNG)
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput2.PNG)
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/ouput3.PNG)
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/output2.PNG)
+
+
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP8/Documentation/output3.PNG)
 
 
 
