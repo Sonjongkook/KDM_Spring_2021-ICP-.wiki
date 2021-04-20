@@ -13,19 +13,23 @@ Download the source code and make sure it is running at your end.Perform the fol
 
 # b)Describe the Data set
 
-For this ICP-11 I used the CIFAR-10 dataset. It consists of 60000 32x32 color images in 10 classes, with 6000 images per class. There are 50000 training images and 10000 test images.
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/1.PNG)
 
-The dataset is divided into five training batches and one test batch, each with 10000 images. The test batch contains exactly 1000 randomly selected images from each class. The training batches contain the remaining images in random order, but some training batches may contain more images from one class than another. Between them, the training batches contain exactly 5000 images from each class.
+For this ICP-11 I used the CIFAR-10 dataset. It consists of 60000 32x32 color images in 10 classes, with 6000 images per class. The dataset consists of 60,000 32 x 32 color images in 10 classes, with 6,000 images per class. There are 50,000 training images and 10,000 test images. These images are taken in varying lighting conditions and at different angles, and since these are colored images, and we will see that there are many variations in the color itself of similar objects.
 
 
 # c)Hyper parameters that you have used 
 
-![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/1.PNG)
+I have added a layer for encoder and decoder which has 1024 units
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/2.PNG)
 
+Also, modified CNN model's filter_size to 6 and pool_size to 3 for better results.
+
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/3.PNG)
 
-
+![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/HyperParameter.PNG)
 
 d)Any other observation that you have made
+
+Overall, the accuracy of the cnn model is relatively low compared to autoencoders in spite of changing the hyper parameters for the model. Autoencoders is an elaborate process on images, so details of images are not lost. 
