@@ -24,6 +24,10 @@ I have added a layer for encoder and decoder which has 1024 units
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/2.PNG)
 
+* filter_size - It refers to the dimensions of the filter/kernel in the ConvNet (3x3 is the currently most widely used filter size. This is because 3x3 is usually the smallest filter size to do image processing).
+
+* pool_size - The size of the smaller matrix that will be overlaid upon the feature map. In this example, we will use a value of 3, which indicates that our pooling matrix will be a 3x3 matrix.
+
 Also, modified CNN model's filter_size to 6 and pool_size to 3 for better results.
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/3.PNG)
