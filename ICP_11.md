@@ -1,4 +1,5 @@
 Download the source code and make sure it is running at your end.Perform the following:
+
 1)Use the source code for CNN and run it on a different data set and report the following:
 
 # a)accuracy of the model
@@ -34,6 +35,6 @@ Also, modified CNN model's filter_size to 6 and pool_size to 3 for better result
 
 ![](https://github.com/Sonjongkook/KDM_Spring_2021-ICP-/blob/main/ICP11/Documentation/HyperParameter.PNG)
 
-d)Any other observation that you have made
+# d)Any other observation that you have made
 
 Overall, the accuracy of the cnn model is relatively low compared to autoencoders in spite of changing the hyper parameters for the model. Autoencoders is an elaborate process on images, so details of images are not lost. 
